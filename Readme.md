@@ -1,4 +1,20 @@
 # Chess
+
+> **Fork for CCSW 413 Software Design Patterns (University of Jeddah, 2025/2026).**
+> Forked from [Forestf90/Chess](https://github.com/Forestf90/Chess) at commit `7979bde`; licensed GPL-3.0 like the original.
+> The game itself is the original authors' work (see About below). We refactored it with six design patterns:
+>
+> | Category | Pattern | Where | Report |
+> |---|---|---|---|
+> | Creational | Factory Method | `pieces/ChessmanFactory` creates the pieces | [factory-method.md](docs/report/factory-method.md) |
+> | Creational | Prototype | `Chessman.copy()` copies the board for the AI | [prototype.md](docs/report/prototype.md) |
+> | Structural | Adapter | `network/SocketConnectionAdapter` wraps the LAN socket | [adapter.md](docs/report/adapter.md) |
+> | Structural | Flyweight | `graphics/PieceSprites` shares one image per piece type and colour | [flyweight.md](docs/report/flyweight.md) |
+> | Behavioral | Command | `moves/` package: moves as objects, Undo/Redo | [command.md](docs/report/command.md) |
+> | Behavioral | Strategy | `opponents/`: Human, AI and Network opponents | [strategy.md](docs/report/strategy.md) |
+>
+> Class diagrams (before and after) are in [docs/diagrams](docs/diagrams), and the Word reports are in [docs/report](docs/report).
+
 Chess is strategy board game played on a checkered board with 64 squares arranged in an 8x8 grid
 
 ![](src/chess/resources/screen1.png)
